@@ -2,6 +2,12 @@
 
 Este repositório contém a implementação de um sistema distribuído utilizando **Java**, **Docker**, **RabbitMQ** e **Inteligência Artificial** (biblioteca Smile). O sistema gera, distribui e classifica mensagens automaticamente em duas categorias independentes.
 
+**Tecnologias:** Java 21, Maven, RabbitMQ (amqp-client), Smile (Naive Bayes), Docker, Docker Compose
+
+🎬 **Vídeo de demonstração:** [assista no YouTube](https://youtu.be/dfbFpADXGxY)
+
+> Projeto acadêmico desenvolvido no curso de Sistemas de Informação da UFPI.
+
 ---
 
 ## 1. Arquitetura do Sistema
